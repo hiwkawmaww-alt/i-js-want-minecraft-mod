@@ -1,0 +1,12 @@
+{
+  "itemGroup.bladegun.main": "Blade & Planetbreaker",
+  "item.bladegun.kusanagi": "Kusanagi, Sword of Legend",
+  "item.bladegun.planet_breaker": "Planet Breaker",
+  "item.bladegun.robot_spawn_egg": "Combat Robot Spawn Egg",
+  "item.bladegun.shogun_spawn_egg": "Giant Shogun Spawn Egg",
+  "entity.bladegun.robot": "Combat Robot",
+  "entity.bladegun.shogun": "Giant Shogun",
+  "item.bladegun.plasma_repeater": "Plasma Repeater",
+  "block.bladegun.sealed_altar": "Sealed Altar",
+  "item.bladegun.war_bell": "Shogun's War Bell"
+}

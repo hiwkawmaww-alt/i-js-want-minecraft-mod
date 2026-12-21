@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:bell" },
+    { "item": "minecraft:iron_block" },
+    { "item": "minecraft:redstone_block" }
+  ],
+  "result": { "id": "bladegun:war_bell", "count": 1 }
+}

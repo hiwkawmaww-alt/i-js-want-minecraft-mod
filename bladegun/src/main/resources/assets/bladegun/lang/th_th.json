@@ -1,0 +1,12 @@
+{
+  "itemGroup.bladegun.main": "ดาบและปืนล้างดาว",
+  "item.bladegun.kusanagi": "คุซานางิ ดาบในตำนาน",
+  "item.bladegun.planet_breaker": "ปืนทำลายดาว",
+  "item.bladegun.robot_spawn_egg": "ไข่เสกหุ่นยนต์นักรบ",
+  "item.bladegun.shogun_spawn_egg": "ไข่เสกโชกุนยักษ์",
+  "entity.bladegun.robot": "หุ่นยนต์นักรบ",
+  "entity.bladegun.shogun": "โชกุนยักษ์",
+  "item.bladegun.plasma_repeater": "ปืนพลาสมารัวเร็ว",
+  "block.bladegun.sealed_altar": "แท่นบูชาผนึก",
+  "item.bladegun.war_bell": "ระฆังศึกโชกุน"
+}
