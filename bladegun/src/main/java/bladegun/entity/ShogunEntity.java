@@ -205,7 +205,7 @@ public class ShogunEntity extends HostileEntity {
                 sw.spawnParticles(ParticleTypes.EXPLOSION, boss.getX() + Math.cos(a) * 4, boss.getY() + 0.2,
                         boss.getZ() + Math.sin(a) * 4, 1, 0, 0, 0, 0);
             }
-            sw.playSound(null, boss.getBlockPos(), SoundEvents.ENTITY_GENERIC_EXPLODE,
+            sw.playSound(null, boss.getBlockPos(), SoundEvents.ENTITY_GENERIC_EXPLODE.value(),
                     SoundCategory.HOSTILE, 2.0f, 0.7f);
         }
     }
