@@ -191,7 +191,7 @@ public class Cutscene {
                 v.damage(src, 40.0f);
                 world.spawnParticles(ParticleTypes.EXPLOSION_EMITTER, v.getX(), v.getY() + 1, v.getZ(), 1, 0, 0, 0, 0);
             }
-            world.playSound(null, player.getBlockPos(), SoundEvents.ENTITY_GENERIC_EXPLODE, SoundCategory.PLAYERS, 3.0f, 0.6f);
+            world.playSound(null, player.getBlockPos(), SoundEvents.ENTITY_GENERIC_EXPLODE.value(), SoundCategory.PLAYERS, 3.0f, 0.6f);
         }
     }
 
