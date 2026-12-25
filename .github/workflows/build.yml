@@ -3,20 +3,30 @@ on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: bladegun
     steps:
       - uses: actions/checkout@v4
+
+      - name: Unpack project.zip
+        run: |
+          unzip -q -o project.zip -d _src
+          DIR=$(dirname "$(find _src -name build.gradle | head -1)")
+          echo "Project folder: $DIR"
+          echo "PROJECT_DIR=$DIR" >> "$GITHUB_ENV"
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
+
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.10.2
-      - run: gradle build
+
+      - name: Build the mod
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: gradle build
+
       - uses: actions/upload-artifact@v4
         with:
           name: bladegun-mod
-          path: bladegun/build/libs/*.jar
+          path: ${{ env.PROJECT_DIR }}/build/libs/*.jar
